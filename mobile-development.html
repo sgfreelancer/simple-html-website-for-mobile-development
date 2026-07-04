@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Development</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    background:#0078ff;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:white;
+    color:#0078ff;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0078ff;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#0078ff;
+}
+
+.about{
+    text-align:center;
+    line-height:1.8;
+}
+
+.contact{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0078ff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:600px){
+header h1{
+    font-size:30px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Mobile Development</h1>
+<p>Building Modern Android & iOS Applications for Businesses</p>
+<a href="#contact" class="btn">Get Started</a>
+</header>
+
+<section>
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Android App Development</h3>
+<p>Custom Android applications designed for performance, security, and scalability.</p>
+</div>
+
+<div class="card">
+<h3>iOS App Development</h3>
+<p>Professional iPhone and iPad applications with modern user experiences.</p>
+</div>
+
+<div class="card">
+<h3>Cross-Platform Apps</h3>
+<p>Develop powerful apps using Flutter and React Native for both Android and iOS.</p>
+</div>
+
+<div class="card">
+<h3>UI/UX Design</h3>
+<p>Beautiful interfaces that improve customer engagement and usability.</p>
+</div>
+
+<div class="card">
+<h3>App Maintenance</h3>
+<p>Regular updates, bug fixes, security improvements, and feature enhancements.</p>
+</div>
+
+<div class="card">
+<h3>App Store Publishing</h3>
+<p>Complete deployment support for Google Play Store and Apple App Store.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Why Choose Us?</h2>
+
+<div class="about">
+<p>
+We develop innovative mobile applications that help startups, businesses, and enterprises
+connect with customers. Our experienced developers create secure, fast, and user-friendly
+mobile apps using the latest technologies. From concept to launch, we provide complete
+mobile app development solutions tailored to your business goals.
+</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+
+<div class="contact">
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Tell us about your mobile app project"></textarea>
+
+<button type="submit">Send Inquiry</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2026 Mobile Development. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
